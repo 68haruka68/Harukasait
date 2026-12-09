@@ -1,0 +1,16 @@
+ПУБЛІКАЦІЯ CODEWAVE STUDIO НА GITHUB PAGES
+
+1. Розпакуй архів.
+2. Створи на github.com новий Public repository: codewave-studio.
+3. Завантаж усі файли та папки з архіву в корінь репозиторію. index.html має бути в корені.
+4. Settings → Pages → Deploy from a branch → main → /(root) → Save.
+5. Дочекайся завершення Actions та відкрий Visit site.
+6. Посилання матиме вигляд https://ТВІЙ-ЛОГІН.github.io/codewave-studio/
+
+Перевір каталог: пошук, категорії, сортування, додавання/видалення позицій і суму.
+F12 → Console:
+window.jQuery?.fn?.jquery
+typeof window.ShopUtils?.cartTotal
+window.CodeWaveShop?.getCartTotal()
+
+У звіт додай реальні скриншоти GitHub Pages та опублікованого сайту. Не позначай публікацію як виконану до появи робочої URL.

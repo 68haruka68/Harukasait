@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="CodeWave Quest — інтерактивна пригода CodeWave Studio."><title>CodeWave Quest — CodeWave Studio</title>
+<link rel="icon" href="images/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="game.css"></head>
+<body class="game-page">
+<header class="site-header"><div class="container nav">
+<a class="brand" href="index.html"><img src="images/logo.svg" width="40" height="40" alt="" class="brand-mark"><span class="brand-name">Code<span>Wave</span></span></a>
+<nav class="nav-links"><a href="catalog.html">Каталог</a><a href="index.html#services">Послуги</a><a href="order.html">Конструктор</a><a href="promo.html">Пропозиція</a></nav>
+<a class="btn btn-small btn-ghost" href="index.html">← На головну</a></div></header>
+<main class="quest-shell">
+<section class="quest-heading container"><span class="eyebrow">INTERACTIVE STORY · CODEWAVE STUDIO</span><h1>CODEWAVE <span class="gradient-text">QUEST</span></h1><p>Твоя ідея заслуговує на власний сайт. Пройди шлях від задуму до першого цифрового бізнесу.</p></section>
+<section class="container game-layout">
+<div class="game-frame">
+<div class="game-topbar"><div><b>СТАРТ: МІСТО ІДЕЙ</b><span id="stageLabel">Місія 01 / Знайомство</span></div><div class="game-stats"><span>✦ <b id="xp">0</b> XP</span><span>₡ <b id="coins">0</b></span></div></div>
+<div class="canvas-wrap"><canvas id="world" width="960" height="600" aria-label="Ігрова мапа CodeWave Quest"></canvas>
+<div class="quest-toast" id="toast" aria-live="polite">Знайди персонажа з позначкою ! та натисни E</div>
+<div class="dialogue hidden" id="dialogue"><div class="dialogue-avatar" id="dialogueAvatar">?</div><div class="dialogue-content"><b id="dialogueName">Персонаж</b><p id="dialogueText"></p><button class="btn btn-small" id="dialogueNext">Далі ↗</button></div></div>
+</div>
+<div class="game-controls"><span><kbd>WASD</kbd> / <kbd>↑↓←→</kbd> рух</span><span><kbd>E</kbd> взаємодія</span><span><kbd>ESC</kbd> закрити діалог</span><button id="resetGame" class="text-button">Скинути прогрес</button></div>
+<div class="touch-controls" aria-label="Мобільне керування"><div class="dpad"><button data-dir="up">▲</button><div><button data-dir="left">◀</button><button data-dir="down">▼</button><button data-dir="right">▶</button></div></div><button id="touchInteract" class="btn btn-small">E · Дія</button></div>
+</div>
+<aside class="quest-sidebar">
+<div class="side-card"><span class="section-tag">YOUR JOURNEY</span><h2>Твій шлях</h2><div class="quest-progress"><div id="progressBar"></div></div><p class="muted" id="progressText">0 із 4 місій завершено</p>
+<ul class="mission-list" id="missionList"><li class="active"><i>01</i><span>Знайомство</span><b>●</b></li><li><i>02</i><span>Знайти CodeWave</span><b>○</b></li><li><i>03</i><span>Створити сайт</span><b>○</b></li><li><i>04</i><span>Перший клієнт</span><b>○</b></li></ul></div>
+<div class="side-card tip-card"><span class="section-tag">ПІДКАЗКА</span><p id="hintText">Підійди до персонажа або об'єкта з позначкою «!» і натисни E.</p></div>
+<div class="side-card reward-card"><span class="section-tag">FINAL REWARD</span><h3>Знижка CodeWave</h3><p class="muted">Заверши всі місії, щоб відкрити промокод.</p><a id="rewardLink" class="btn btn-small disabled-link" href="promo.html">Отримати знижку ↗</a></div>
+</aside></section>
+</main>
+<script src="game.js"></script></body></html>
